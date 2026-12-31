@@ -6,8 +6,10 @@ from __future__ import annotations
 import argparse
 import copy
 import gzip
+import hashlib
 import json
 import re
+import unicodedata
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 from dataclasses import dataclass
@@ -16,6 +18,12 @@ from pathlib import Path
 
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
 BRACKET_RE = re.compile(r"\[[^\]]*]")
+QUALITY_SUFFIX_RE = re.compile(
+    r"\s*\[(?:超清HDR|超清|高清|标清|4K|8K|HDR|HD|SD|UHD|FHD)\]\s*$",
+    re.IGNORECASE,
+)
+# Frozen IDs from the last pre-reordering release (2026-12-30).
+LEGACY_IDS_PATH = Path(__file__).with_name("channel_ids.json")
 
 
 @dataclass
@@ -117,10 +125,35 @@ def candidate_names(tvg_name: str, title: str) -> list[str]:
     return list(dict.fromkeys(name for name in names if name))
 
 
+def channel_identity(title: str) -> str:
+    # The display title identifies the logical channel, not the stream quality
+    # or the selected guide provider. Keep regional/other qualifiers intact.
+    title = unicodedata.normalize("NFC", title)
+    while (stripped := QUALITY_SUFFIX_RE.sub("", title)) != title:
+        title = stripped
+    return " ".join(title.split()).casefold()
+
+
+def stable_id(identity: str, legacy_ids: dict[str, str]) -> str:
+    if identity in legacy_ids:
+        return legacy_ids[identity]
+    # Separate namespace: a new channel cannot claim any historical numeric ID.
+    return "bj-mobile-name-" + hashlib.sha256(identity.encode("utf-8")).hexdigest()
+
+
+def guide_rank(channel: GuideChannel) -> tuple[int, int, int, str]:
+    return (
+        channel.source,
+        -len(channel.programmes),
+        -len(channel.names),
+        channel.channel_id,
+    )
+
+
 def choose_channels(
     playlist: list[tuple[str, str]],
     guides: list[list[GuideChannel]],
-) -> tuple[dict[str, GuideChannel], dict[tuple[int, str], str]]:
+) -> tuple[dict[str, GuideChannel], dict[str, str]]:
     indexes: list[dict[str, list[GuideChannel]]] = []
     for channels in guides:
         index: dict[str, list[GuideChannel]] = defaultdict(list)
@@ -131,9 +164,11 @@ def choose_channels(
                     index[key].append(channel)
         indexes.append(index)
 
-    selected_by_title: dict[str, GuideChannel] = {}
-    output_ids: dict[tuple[int, str], str] = {}
-    for position, (tvg_name, title) in enumerate(playlist, start=1):
+    selected_by_identity: dict[str, GuideChannel] = {}
+    for tvg_name, title in playlist:
+        identity = channel_identity(title)
+        if not identity:
+            continue
         selected = None
         for index in indexes:
             matches: list[GuideChannel] = []
@@ -153,17 +188,27 @@ def choose_channels(
                 break
         if not selected:
             continue
-        selected_by_title[title] = selected
-        key = (selected.source, selected.channel_id)
-        if key not in output_ids:
-            output_ids[key] = f"bj-mobile-{position:03d}"
+        previous = selected_by_identity.get(identity)
+        if previous is None or guide_rank(selected) < guide_rank(previous):
+            selected_by_identity[identity] = selected
+
+    legacy_ids = json.loads(LEGACY_IDS_PATH.read_text(encoding="utf-8"))
+    if len(legacy_ids) != len(set(legacy_ids.values())):
+        raise ValueError("Duplicate IDs in channel_ids.json")
+    selected_by_title = {}
+    output_ids = {}
+    for _, title in playlist:
+        identity = channel_identity(title)
+        if identity in selected_by_identity:
+            selected_by_title[title] = selected_by_identity[identity]
+            output_ids[title] = stable_id(identity, legacy_ids)
     return selected_by_title, output_ids
 
 
 def write_guide(
     output: Path,
     selected: dict[str, GuideChannel],
-    output_ids: dict[tuple[int, str], str],
+    output_ids: dict[str, str],
 ) -> tuple[int, int]:
     root = ET.Element(
         "tv",
@@ -173,18 +218,18 @@ def write_guide(
         },
     )
     unique = {
-        (channel.source, channel.channel_id): channel
-        for channel in selected.values()
+        output_ids[title]: channel
+        for title, channel in selected.items()
     }
     programme_count = 0
     for key, channel in unique.items():
         element = copy.deepcopy(channel.element)
-        element.set("id", output_ids[key])
+        element.set("id", key)
         root.append(element)
     for key, channel in unique.items():
         for programme in channel.programmes:
             element = copy.deepcopy(programme)
-            element.set("channel", output_ids[key])
+            element.set("channel", key)
             root.append(element)
             programme_count += 1
 
@@ -201,13 +246,12 @@ def write_guide(
 def write_mapping(
     output: Path,
     selected: dict[str, GuideChannel],
-    output_ids: dict[tuple[int, str], str],
+    output_ids: dict[str, str],
 ) -> None:
     channels = {}
     for title, channel in selected.items():
-        key = (channel.source, channel.channel_id)
         channels[title] = {
-            "tvg-id": output_ids[key],
+            "tvg-id": output_ids[title],
             "tvg-name": channel.names[0] if channel.names else channel.channel_id,
         }
     output.write_text(

@@ -5,9 +5,11 @@ on:
     - cron: "0 20 * * *"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - "scripts/update_playlist.py"
       - "scripts/update_epg.py"
+      - "scripts/channel_ids.json"
       - "tests/**"
       - ".github/workflows/update.yml"
 
@@ -20,6 +22,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
