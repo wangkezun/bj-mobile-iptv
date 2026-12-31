@@ -90,7 +90,7 @@ rtp://228.1.1.165:4120
 rtp://228.1.1.172:4120
 #EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",家庭影院[高清]
 rtp://228.1.1.174:4120
-#EXTINF:-1 tvg-id="bj-mobile-043" tvg-name="戏曲精选专区" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E7%B2%BE%E9%80%89.png",精选[高清]
+#EXTINF:-1 tvg-id="bj-mobile-043" tvg-name="看天下精选专区" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E7%B2%BE%E9%80%89.png",精选[高清]
 rtp://228.1.1.155:4120
 #EXTINF:-1 tvg-id="bj-mobile-044" tvg-name="经典电影专区" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/IPTV%E7%BB%8F%E5%85%B8%E7%94%B5%E5%BD%B1.png",经典电影[高清]
 rtp://228.1.1.89:9024
@@ -123,43 +123,43 @@ rtp://228.1.1.135:8002
 rtp://228.1.1.40:3002
 #EXTINF:-1 tvg-id="bj-mobile-053" tvg-name="东方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",东方卫视[超清HDR]
 rtp://228.1.1.43:3006
-#EXTINF:-1 tvg-id="bj-mobile-054" tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-055" tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视[超清HDR]
 rtp://228.1.1.41:3002
-#EXTINF:-1 tvg-id="bj-mobile-055" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-054" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视[超清HDR]
 rtp://228.1.1.45:3004
-#EXTINF:-1 tvg-id="bj-mobile-056" tvg-name="山东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-058" tvg-name="山东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视[超清HDR]
 rtp://228.1.1.46:3006
-#EXTINF:-1 tvg-id="bj-mobile-057" tvg-name="深圳卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-056" tvg-name="深圳卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视[超清HDR]
 rtp://228.1.1.55:2000
-#EXTINF:-1 tvg-id="bj-mobile-058" tvg-name="四川卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png",四川卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-059" tvg-name="四川卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png",四川卫视[超清HDR]
 rtp://228.1.1.47:3000
-#EXTINF:-1 tvg-id="bj-mobile-059" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-057" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视[超清HDR]
 rtp://228.1.1.54:2000
-#EXTINF:-1 tvg-id="bj-mobile-060" tvg-name="天津卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png",天津卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-061" tvg-name="天津卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png",天津卫视[超清HDR]
 rtp://228.1.1.79:3012
-#EXTINF:-1 tvg-id="bj-mobile-061" tvg-name="辽宁卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png",辽宁卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-067" tvg-name="辽宁卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png",辽宁卫视[超清HDR]
 rtp://228.1.1.75:3008
-#EXTINF:-1 tvg-id="bj-mobile-062" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-072" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视[超清HDR]
 rtp://228.1.1.78:3010
-#EXTINF:-1 tvg-id="bj-mobile-063" tvg-name="重庆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-062" tvg-name="重庆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视[超清HDR]
 rtp://228.1.1.76:3010
-#EXTINF:-1 tvg-id="bj-mobile-064" tvg-name="贵州卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",贵州卫视[超清HDR]
+#EXTINF:-1 tvg-id="bj-mobile-070" tvg-name="贵州卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",贵州卫视[超清HDR]
 rtp://228.1.1.74:3008
-#EXTINF:-1 tvg-id="bj-mobile-065" tvg-name="安徽卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",安徽卫视[高清]
+#EXTINF:-1 tvg-id="bj-mobile-060" tvg-name="安徽卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",安徽卫视[高清]
 rtp://228.1.1.21:8064
-#EXTINF:-1 tvg-id="bj-mobile-066" tvg-name="黑龙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视[高清]
+#EXTINF:-1 tvg-id="bj-mobile-063" tvg-name="黑龙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视[高清]
 rtp://228.1.1.35:8016
-#EXTINF:-1 tvg-id="bj-mobile-067" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",河北卫视[高清]
+#EXTINF:-1 tvg-id="bj-mobile-064" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",河北卫视[高清]
 rtp://228.1.1.187:8072
-#EXTINF:-1 tvg-id="bj-mobile-068" tvg-name="河南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视[高清]
+#EXTINF:-1 tvg-id="bj-mobile-065" tvg-name="河南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视[高清]
 rtp://228.1.1.236:8184
-#EXTINF:-1 tvg-id="bj-mobile-069" tvg-name="陕西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png",陕西卫视[高清]
+#EXTINF:-1 tvg-id="bj-mobile-066" tvg-name="陕西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png",陕西卫视[高清]
 rtp://228.1.1.72:8220
-#EXTINF:-1 tvg-id="bj-mobile-070" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",湖北卫视[高清]
+#EXTINF:-1 tvg-id="bj-mobile-068" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",湖北卫视[高清]
 rtp://228.1.1.16:8044
-#EXTINF:-1 tvg-id="bj-mobile-071" tvg-name="吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",吉林卫视[高清]
+#EXTINF:-1 tvg-id="bj-mobile-069" tvg-name="吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",吉林卫视[高清]
 rtp://228.1.1.214:8172
-#EXTINF:-1 tvg-id="bj-mobile-072" tvg-name="东南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视[高清]
+#EXTINF:-1 tvg-id="bj-mobile-071" tvg-name="东南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视[高清]
 rtp://228.1.1.185:8148
 #EXTINF:-1 tvg-id="bj-mobile-073" tvg-name="甘肃卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png",甘肃卫视[高清]
 rtp://228.1.1.242:8180
@@ -268,7 +268,7 @@ rtp://228.1.1.144:8002
 rtp://228.1.1.156:4120
 #EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%86%9B%E4%BA%8B.png",军事[高清]
 rtp://228.1.1.157:4120
-#EXTINF:-1 tvg-id="bj-mobile-118" tvg-name="国学" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%9B%BD%E5%AD%A6.png",国学[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%9B%BD%E5%AD%A6.png",国学[高清]
 rtp://228.1.1.158:4120
 #EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%A2%A8%E5%AE%9D.png",墨宝[高清]
 rtp://228.1.1.164:4120
