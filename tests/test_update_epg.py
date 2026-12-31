@@ -45,14 +45,14 @@ rtp://228.1.1.29:8008
             self.assertEqual((matched, channels, programmes), (1, 1, 1))
             with gzip.open(output, "rb") as stream:
                 tree = ET.parse(stream)
-            self.assertEqual(tree.find("channel").get("id"), "bj-mobile-001")
+            self.assertEqual(tree.find("channel").get("id"), "bj-mobile-011")
             self.assertEqual(
-                tree.find("programme").get("channel"), "bj-mobile-001"
+                tree.find("programme").get("channel"), "bj-mobile-011"
             )
             data = json.loads(mapping.read_text(encoding="utf-8"))
             self.assertEqual(
                 data["channels"]["CCTV-1 综合[高清]"]["tvg-id"],
-                "bj-mobile-001",
+                "bj-mobile-011",
             )
 
 
