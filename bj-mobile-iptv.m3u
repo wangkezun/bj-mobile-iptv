@@ -47,7 +47,7 @@ rtp://228.1.1.26:8104
 rtp://228.1.1.194:8002
 #EXTINF:-1 tvg-id="bj-mobile-022" tvg-name="CCTV-9 纪录" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CCTV9.png",CCTV-9 纪录[高清]
 rtp://228.1.1.27:8112
-#EXTINF:-1 tvg-id="bj-mobile-023" tvg-name="CCTV-10科教" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CCTV10.png",CCTV-10 科教[高清]
+#EXTINF:-1 tvg-id="bj-mobile-023" tvg-name="CCTV-10 科教" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CCTV10.png",CCTV-10 科教[高清]
 rtp://228.1.1.29:8116
 #EXTINF:-1 tvg-id="bj-mobile-024" tvg-name="CCTV-11 戏曲" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CCTV11.png",CCTV-11 戏曲[高清]
 rtp://228.1.1.182:8120
@@ -55,7 +55,7 @@ rtp://228.1.1.182:8120
 rtp://228.1.1.30:8124
 #EXTINF:-1 tvg-id="bj-mobile-026" tvg-name="CCTV-13 新闻" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CCTV13.png",CCTV-13 新闻[高清]
 rtp://228.1.1.212:8128
-#EXTINF:-1 tvg-id="bj-mobile-027" tvg-name="CCTV-14少儿" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CCTV14.png",CCTV-14 少儿[高清]
+#EXTINF:-1 tvg-id="bj-mobile-027" tvg-name="CCTV-14 少儿" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CCTV14.png",CCTV-14 少儿[高清]
 rtp://228.1.1.31:8132
 #EXTINF:-1 tvg-id="bj-mobile-028" tvg-name="CCTV-15 音乐" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CCTV15.png",CCTV-15 音乐[高清]
 rtp://228.1.1.183:8136
@@ -90,7 +90,7 @@ rtp://228.1.1.165:4120
 rtp://228.1.1.172:4120
 #EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",家庭影院[高清]
 rtp://228.1.1.174:4120
-#EXTINF:-1 tvg-id="bj-mobile-043" tvg-name="看天下精选专区" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E7%B2%BE%E9%80%89.png",精选[高清]
+#EXTINF:-1 tvg-id="bj-mobile-043" tvg-name="戏曲精选专区" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E7%B2%BE%E9%80%89.png",精选[高清]
 rtp://228.1.1.155:4120
 #EXTINF:-1 tvg-id="bj-mobile-044" tvg-name="经典电影专区" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/IPTV%E7%BB%8F%E5%85%B8%E7%94%B5%E5%BD%B1.png",经典电影[高清]
 rtp://228.1.1.89:9024
@@ -227,7 +227,7 @@ rtp://228.1.1.171:4120
 rtp://228.1.1.86:9012
 #EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E7%BA%A2%E8%89%B2%E5%BD%B1%E9%99%A2.png",红色影院[高清]
 rtp://228.1.1.169:4120
-#EXTINF:-1 tvg-id="bj-mobile-104" tvg-name="经典剧场" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E7%BB%8F%E5%85%B8%E5%89%A7%E5%9C%BA.png",经典剧场[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E7%BB%8F%E5%85%B8%E5%89%A7%E5%9C%BA.png",经典剧场[高清]
 rtp://228.1.1.166:4120
 #EXTINF:-1 tvg-id="bj-mobile-105" tvg-name="CGTN英语" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CGTN.png",CGTN 新闻[高清]
 rtp://228.1.1.204:4220
@@ -237,7 +237,7 @@ rtp://228.1.1.205:4220
 rtp://228.1.1.206:4220
 #EXTINF:-1 tvg-id="bj-mobile-108" tvg-name="CGTN法语" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CGTN%E6%B3%95%E8%AF%AD.png",CGTN 法语[高清]
 rtp://228.1.1.207:4220
-#EXTINF:-1 tvg-id="bj-mobile-109" tvg-name="CGTN阿语" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CGTN%E9%98%BF%E6%8B%89%E4%BC%AF%E8%AF%AD.png",CGTN 阿拉伯语[高清]
+#EXTINF:-1 tvg-id="bj-mobile-109" tvg-name="CGTN阿拉伯" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CGTN%E9%98%BF%E6%8B%89%E4%BC%AF%E8%AF%AD.png",CGTN 阿拉伯语[高清]
 rtp://228.1.1.208:4220
 #EXTINF:-1 tvg-id="bj-mobile-110" tvg-name="CGTN俄语" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/CGTN%E4%BF%84%E8%AF%AD.png",CGTN 俄语[高清]
 rtp://228.1.1.209:4220
@@ -268,7 +268,7 @@ rtp://228.1.1.144:8002
 rtp://228.1.1.156:4120
 #EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%86%9B%E4%BA%8B.png",军事[高清]
 rtp://228.1.1.157:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%9B%BD%E5%AD%A6.png",国学[高清]
+#EXTINF:-1 tvg-id="bj-mobile-118" tvg-name="国学" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%9B%BD%E5%AD%A6.png",国学[高清]
 rtp://228.1.1.158:4120
 #EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://cdn.jsdelivr.net/gh/mytv-android/myTVlogo@main/img/%E5%A2%A8%E5%AE%9D.png",墨宝[高清]
 rtp://228.1.1.164:4120
